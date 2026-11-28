@@ -1,0 +1,1375 @@
+{
+ "categories": {
+  "AirPods": {
+   "AirPods Max 2": {
+    "parts": {
+     "MHWK4AM/A": {
+      "name": "AirPods Max 2 - Midnight",
+      "price": 549.0
+     },
+     "MHWL4AM/A": {
+      "name": "AirPods Max 2 - Starlight",
+      "price": 549.0
+     },
+     "MHWM4AM/A": {
+      "name": "AirPods Max 2 - Blue",
+      "price": 549.0
+     },
+     "MHWN4AM/A": {
+      "name": "AirPods Max 2 - Orange",
+      "price": 549.0
+     },
+     "MHWP4AM/A": {
+      "name": "AirPods Max 2 - Purple",
+      "price": 549.0
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-airpods/airpods-max"
+   },
+   "AirPods\u00a05": {
+    "parts": {
+     "MKFT4LL/A": {
+      "name": "AirPods 5 with Wireless Charging Case",
+      "price": 149.0
+     },
+     "MKFW4LL/A": {
+      "name": "AirPods 5",
+      "price": 129.0
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-airpods/airpods-4"
+   }
+  },
+  "Home & TV": {
+   "Apple HomeView": {
+    "parts": {
+     "MDH14LL/A": {
+      "name": "Apple HomeView - Silver",
+      "price": 299.0
+     },
+     "MDH24LL/A": {
+      "name": "Apple HomeView - Space Gray",
+      "price": 299.0
+     },
+     "MDH34LL/A": {
+      "name": "Apple HomeView - Starlight",
+      "price": 299.0
+     },
+     "MDH44LL/A": {
+      "name": "Apple HomeView - Rose Pink",
+      "price": 299.0
+     },
+     "MDV64LL/A": {
+      "name": "Apple HomeView (Wall Mounted) - Silver",
+      "price": 299.0
+     },
+     "MDV74LL/A": {
+      "name": "Apple HomeView (Wall Mounted) - Space Gray",
+      "price": 299.0
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-home/apple-homeview"
+   },
+   "HomePod (2nd generation)": {
+    "parts": {
+     "MDEW4LL/A": {
+      "name": "HomePod - Midnight",
+      "price": 349.0
+     },
+     "MDEY4LL/A": {
+      "name": "HomePod - White",
+      "price": 349.0
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-homepod/homepod"
+   },
+   "HomePod\u00a0mini\u00a02": {
+    "parts": {
+     "MGHJ4AM/A": {
+      "name": "HomePod mini\u00a02 - Midnight",
+      "price": 149.0
+     },
+     "MGHK4AM/A": {
+      "name": "HomePod mini\u00a02 - White",
+      "price": 149.0
+     },
+     "MGHL4AM/A": {
+      "name": "HomePod\u00a0mini\u00a02 - Green",
+      "price": 149.0
+     },
+     "MGHM4AM/A": {
+      "name": "HomePod mini\u00a02 - Blue",
+      "price": 149.0
+     },
+     "MGKR4AM/A": {
+      "name": "HomePod\u00a0mini\u00a02 - Pink",
+      "price": 149.0
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-homepod/homepod-mini"
+   }
+  },
+  "Mac": {
+   "Mac Studio": {
+    "parts": {
+     "MHL64LL/A": {
+      "name": "Mac Studio",
+      "price": null
+     },
+     "MHL74LL/A": {
+      "name": "Mac Studio",
+      "price": null
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-mac/mac-studio"
+   },
+   "Mac mini": {
+    "parts": {
+     "MHQK4LL/A": {
+      "name": "Mac mini",
+      "price": null
+     },
+     "MHQN4LL/A": {
+      "name": "Mac mini",
+      "price": null
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-mac/mac-mini"
+   },
+   "MacBook Air": {
+    "parts": {
+     "MDH74LL/A": {
+      "name": "MacBook Air 13-inch Silver 10-core CPU/8-core GPU",
+      "price": null
+     },
+     "MDHA4LL/A": {
+      "name": "MacBook Air 13-inch Starlight 10-core CPU/8-core GPU",
+      "price": null
+     },
+     "MDHE4LL/A": {
+      "name": "MacBook Air 13-inch Midnight 10-core CPU/8-core GPU",
+      "price": null
+     },
+     "MDHH4LL/A": {
+      "name": "MacBook Air 13-inch Skyblue 10-core CPU/8-core GPU",
+      "price": null
+     },
+     "MDV94LL/A": {
+      "name": "MacBook Air 15-inch Silver 10-core CPU/10-core GPU",
+      "price": null
+     },
+     "MDVD4LL/A": {
+      "name": "MacBook Air 15-inch Starlight 10-core CPU/10-core GPU",
+      "price": null
+     },
+     "MDVH4LL/A": {
+      "name": "MacBook Air 15-inch Midnight 10-core CPU/10-core GPU",
+      "price": null
+     },
+     "MDVQ4LL/A": {
+      "name": "MacBook Air 15-inch Skyblue 10-core CPU/10-core GPU",
+      "price": null
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-mac/macbook-air"
+   },
+   "MacBook Pro with Liquid Retina XDR": {
+    "parts": {
+     "MGDN4LL/A": {
+      "name": "MacBook Pro with Liquid Retina XDR 14-inch Silver",
+      "price": null
+     },
+     "MGDQ4LL/A": {
+      "name": "MacBook Pro with Liquid Retina XDR 14-inch Silver",
+      "price": null
+     },
+     "MGDR4LL/A": {
+      "name": "MacBook Pro with Liquid Retina XDR 14-inch Spaceblack",
+      "price": null
+     },
+     "MGDU4LL/A": {
+      "name": "MacBook Pro with Liquid Retina XDR 14-inch Spaceblack",
+      "price": null
+     },
+     "MGE44LL/A": {
+      "name": "MacBook Pro with Liquid Retina XDR 16-inch Silver",
+      "price": null
+     },
+     "MGE74LL/A": {
+      "name": "MacBook Pro with Liquid Retina XDR 16-inch Silver",
+      "price": null
+     },
+     "MGEA4LL/A": {
+      "name": "MacBook Pro with Liquid Retina XDR 16-inch Spaceblack",
+      "price": null
+     },
+     "MGED4LL/A": {
+      "name": "MacBook Pro with Liquid Retina XDR 16-inch Spaceblack",
+      "price": null
+     },
+     "MHWT4LL/A": {
+      "name": "MacBook Pro with Liquid Retina XDR 14-inch Spaceblack",
+      "price": null
+     },
+     "MHWW4LL/A": {
+      "name": "MacBook Pro with Liquid Retina XDR 14-inch Silver",
+      "price": null
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-mac/macbook-pro"
+   },
+   "MacBook Pro with PROLED XDR Display": {
+    "parts": {
+     "MJ2G4LL/A": {
+      "name": "MacBook Pro with PROLED XDR Display 14-inch Silver",
+      "price": null
+     },
+     "MJ2J4LL/A": {
+      "name": "MacBook Pro with PROLED XDR Display 14-inch Silver",
+      "price": null
+     },
+     "MJ2K4LL/A": {
+      "name": "MacBook Pro with PROLED XDR Display 14-inch Spaceblack",
+      "price": null
+     },
+     "MJ2M4LL/A": {
+      "name": "MacBook Pro with PROLED XDR Display 14-inch Spaceblack",
+      "price": null
+     },
+     "MJ2W4LL/A": {
+      "name": "MacBook Pro with PROLED XDR Display 16-inch Silver",
+      "price": null
+     },
+     "MJ2X4LL/A": {
+      "name": "MacBook Pro with PROLED XDR Display 16-inch Silver",
+      "price": null
+     },
+     "MJ2Y4LL/A": {
+      "name": "MacBook Pro with PROLED XDR Display 16-inch Silver",
+      "price": null
+     },
+     "MJ304LL/A": {
+      "name": "MacBook Pro with PROLED XDR Display 16-inch Spaceblack",
+      "price": null
+     },
+     "MJ314LL/A": {
+      "name": "MacBook Pro with PROLED XDR Display 16-inch Spaceblack",
+      "price": null
+     },
+     "MJ334LL/A": {
+      "name": "MacBook Pro with PROLED XDR Display 16-inch Spaceblack",
+      "price": null
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-mac/macbook-pro-proled-xdr"
+   },
+   "MacBook\u00a0Neo": {
+    "parts": {
+     "MHFA4LL/A": {
+      "name": "MacBook\u00a0Neo Silver 6-core CPU/5-core GPU",
+      "price": null
+     },
+     "MHFC4LL/A": {
+      "name": "MacBook\u00a0Neo Silver 6-core CPU/5-core GPU",
+      "price": null
+     },
+     "MHFD4LL/A": {
+      "name": "MacBook\u00a0Neo Citrus 6-core CPU/5-core GPU",
+      "price": null
+     },
+     "MHFE4LL/A": {
+      "name": "MacBook\u00a0Neo Citrus 6-core CPU/5-core GPU",
+      "price": null
+     },
+     "MHFF4LL/A": {
+      "name": "MacBook\u00a0Neo Indigo 6-core CPU/5-core GPU",
+      "price": null
+     },
+     "MHFG4LL/A": {
+      "name": "MacBook\u00a0Neo Indigo 6-core CPU/5-core GPU",
+      "price": null
+     },
+     "MHFH4LL/A": {
+      "name": "MacBook\u00a0Neo Blush 6-core CPU/5-core GPU",
+      "price": null
+     },
+     "MHFJ4LL/A": {
+      "name": "MacBook\u00a0Neo Blush 6-core CPU/5-core GPU",
+      "price": null
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-mac/macbook-neo"
+   },
+   "Studio\u00a0Display": {
+    "parts": {
+     "MFEW4LL/A": {
+      "name": "Studio Display - Standard glass - Tilt- and height-adjustable stand",
+      "price": 1999.0
+     },
+     "MFEX4LL/A": {
+      "name": "Studio Display - Standard glass - Tilt-adjustable stand",
+      "price": 1599.0
+     },
+     "MFEY4LL/A": {
+      "name": "Studio Display - Standard glass - VESA mount adapter",
+      "price": 1599.0
+     },
+     "MFF04LL/A": {
+      "name": "Studio Display - Nano-texture glass - Tilt- and height-adjustable stand",
+      "price": 2299.0
+     },
+     "MFF14LL/A": {
+      "name": "Studio Display - Nano-texture glass - Tilt-adjustable stand",
+      "price": 1899.0
+     },
+     "MFF24LL/A": {
+      "name": "Studio Display - Nano-texture glass - VESA mount adapter",
+      "price": 1899.0
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-mac/studio-display"
+   },
+   "Studio\u00a0Display XDR": {
+    "parts": {
+     "MFEL4LL/A": {
+      "name": "Studio Display XDR - Standard glass - Tilt- and height-adjustable stand",
+      "price": 3299.0
+     },
+     "MFEN4LL/A": {
+      "name": "Studio Display XDR - Standard glass - VESA mount adapter (stand not included)",
+      "price": 2899.0
+     },
+     "MFEP4LL/A": {
+      "name": "Studio Display XDR - Nano-texture glass - Tilt- and height-adjustable stand",
+      "price": 3599.0
+     },
+     "MFEQ4LL/A": {
+      "name": "Studio Display XDR - Nano-texture glass - VESA mount adapter (stand not included)",
+      "price": 3199.0
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-mac/studio-display-xdr"
+   },
+   "iMac": {
+    "parts": {
+     "MH064LL/A": {
+      "name": "iMac Silver 10-core CPU/10-core GPU",
+      "price": null
+     },
+     "MH084LL/A": {
+      "name": "iMac Green 10-core CPU/10-core GPU",
+      "price": null
+     },
+     "MH094LL/A": {
+      "name": "iMac Blue 10-core CPU/10-core GPU",
+      "price": null
+     },
+     "MH0A4LL/A": {
+      "name": "iMac Pink 10-core CPU/10-core GPU",
+      "price": null
+     },
+     "MH114LL/A": {
+      "name": "iMac Silver 12-core CPU/12-core GPU",
+      "price": null
+     },
+     "MH174LL/A": {
+      "name": "iMac Yellow 12-core CPU/12-core GPU",
+      "price": null
+     },
+     "MH1D4LL/A": {
+      "name": "iMac Green 12-core CPU/12-core GPU",
+      "price": null
+     },
+     "MH1H4LL/A": {
+      "name": "iMac Blue 12-core CPU/12-core GPU",
+      "price": null
+     },
+     "MH1P4LL/A": {
+      "name": "iMac Pink 12-core CPU/12-core GPU",
+      "price": null
+     },
+     "MH1W4LL/A": {
+      "name": "iMac Purple 12-core CPU/12-core GPU",
+      "price": null
+     },
+     "MH214LL/A": {
+      "name": "iMac Orange 12-core CPU/12-core GPU",
+      "price": null
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-mac/imac"
+   }
+  },
+  "iPad": {
+   "iPad": {
+    "parts": {
+     "MD3Y4LL/A": {
+      "name": "iPad Wi-Fi 128GB\u00a0- Silver",
+      "price": 449.0
+     },
+     "MD4A4LL/A": {
+      "name": "iPad Wi-Fi 128GB\u00a0- Blue",
+      "price": 449.0
+     },
+     "MD4D4LL/A": {
+      "name": "iPad Wi-Fi 128GB\u00a0- Yellow",
+      "price": 449.0
+     },
+     "MD4E4LL/A": {
+      "name": "iPad Wi-Fi 128GB\u00a0- Pink",
+      "price": 449.0
+     },
+     "MD4G4LL/A": {
+      "name": "iPad Wi-Fi 256GB\u00a0- Silver",
+      "price": 549.0
+     },
+     "MD4H4LL/A": {
+      "name": "iPad Wi-Fi 256GB\u00a0- Blue",
+      "price": 549.0
+     },
+     "MD4J4LL/A": {
+      "name": "iPad Wi-Fi 256GB\u00a0- Yellow",
+      "price": 549.0
+     },
+     "MD4P4LL/A": {
+      "name": "iPad Wi-Fi 256GB\u00a0- Pink",
+      "price": 549.0
+     },
+     "MD4Q4LL/A": {
+      "name": "iPad Wi-Fi 512GB\u00a0- Silver",
+      "price": 749.0
+     },
+     "MD4Y4LL/A": {
+      "name": "iPad Wi-Fi 512GB\u00a0- Blue",
+      "price": 749.0
+     },
+     "MD5A4LL/A": {
+      "name": "iPad Wi-Fi 512GB\u00a0- Yellow",
+      "price": 749.0
+     },
+     "MD5C4LL/A": {
+      "name": "iPad Wi-Fi 512GB\u00a0- Pink",
+      "price": 749.0
+     },
+     "MD7F4LL/A": {
+      "name": "iPad Wi\u2011Fi + Cellular 128GB\u00a0- Silver",
+      "price": 599.0
+     },
+     "MD7G4LL/A": {
+      "name": "iPad Wi\u2011Fi + Cellular 128GB\u00a0- Blue",
+      "price": 599.0
+     },
+     "MD7H4LL/A": {
+      "name": "iPad Wi\u2011Fi + Cellular 128GB\u00a0- Yellow",
+      "price": 599.0
+     },
+     "MD7J4LL/A": {
+      "name": "iPad Wi\u2011Fi + Cellular 128GB\u00a0- Pink",
+      "price": 599.0
+     },
+     "MD7K4LL/A": {
+      "name": "iPad Wi\u2011Fi + Cellular 256GB\u00a0- Silver",
+      "price": 699.0
+     },
+     "MD7L4LL/A": {
+      "name": "iPad Wi\u2011Fi + Cellular 256GB\u00a0- Blue",
+      "price": 699.0
+     },
+     "MD7M4LL/A": {
+      "name": "iPad Wi\u2011Fi + Cellular 256GB\u00a0- Yellow",
+      "price": 699.0
+     },
+     "MD7N4LL/A": {
+      "name": "iPad Wi\u2011Fi + Cellular 256GB\u00a0- Pink",
+      "price": 699.0
+     },
+     "MD7P4LL/A": {
+      "name": "iPad Wi\u2011Fi + Cellular 512GB\u00a0- Silver",
+      "price": 899.0
+     },
+     "MD7Q4LL/A": {
+      "name": "iPad Wi\u2011Fi + Cellular 512GB\u00a0- Blue",
+      "price": 899.0
+     },
+     "MD7R4LL/A": {
+      "name": "iPad Wi\u2011Fi + Cellular 512GB\u00a0- Yellow",
+      "price": 899.0
+     },
+     "MD7T4LL/A": {
+      "name": "iPad Wi\u2011Fi + Cellular 512GB\u00a0- Pink",
+      "price": 899.0
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-ipad/ipad"
+   },
+   "iPad Air": {
+    "parts": {
+     "MH304LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi 128GB - Space Gray",
+      "price": 749.0
+     },
+     "MH314LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi 128GB - Blue",
+      "price": 749.0
+     },
+     "MH334LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi 128GB - Starlight",
+      "price": 749.0
+     },
+     "MH344LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi 128GB - Purple",
+      "price": 749.0
+     },
+     "MH354LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi 256GB - Space Gray",
+      "price": 849.0
+     },
+     "MH364LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi 256GB - Blue",
+      "price": 849.0
+     },
+     "MH374LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi 256GB - Starlight",
+      "price": 849.0
+     },
+     "MH394LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi 256GB - Purple",
+      "price": 849.0
+     },
+     "MH3A4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi 512GB - Space Gray",
+      "price": 1049.0
+     },
+     "MH3C4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi 512GB - Blue",
+      "price": 1049.0
+     },
+     "MH3D4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi 512GB - Starlight",
+      "price": 1049.0
+     },
+     "MH3E4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi 512GB - Purple",
+      "price": 1049.0
+     },
+     "MH3G4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi 1TB - Space Gray",
+      "price": 1349.0
+     },
+     "MH3H4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi 1TB - Blue",
+      "price": 1349.0
+     },
+     "MH3J4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi 1TB - Starlight",
+      "price": 1349.0
+     },
+     "MH3K4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi 1TB - Purple",
+      "price": 1349.0
+     },
+     "MH5N4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi 128GB - Space Gray",
+      "price": 949.0
+     },
+     "MH5P4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi 128GB - Blue",
+      "price": 949.0
+     },
+     "MH5Q4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi 128GB - Starlight",
+      "price": 949.0
+     },
+     "MH5T4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi 128GB - Purple",
+      "price": 949.0
+     },
+     "MH5U4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi 256GB - Space Gray",
+      "price": 1049.0
+     },
+     "MH5V4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi 256GB - Blue",
+      "price": 1049.0
+     },
+     "MH5W4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi 256GB - Starlight",
+      "price": 1049.0
+     },
+     "MH5X4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi 256GB - Purple",
+      "price": 1049.0
+     },
+     "MH5Y4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi 512GB - Space Gray",
+      "price": 1249.0
+     },
+     "MH604LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi 512GB - Blue",
+      "price": 1249.0
+     },
+     "MH614LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi 512GB - Starlight",
+      "price": 1249.0
+     },
+     "MH624LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi 512GB - Purple",
+      "price": 1249.0
+     },
+     "MH634LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi 1TB - Space Gray",
+      "price": 1549.0
+     },
+     "MH644LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi 1TB - Blue",
+      "price": 1549.0
+     },
+     "MH654LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi 1TB - Starlight",
+      "price": 1549.0
+     },
+     "MH784LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi + Cellular 128GB - Space Gray",
+      "price": 899.0
+     },
+     "MH794LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi + Cellular 128GB - Blue",
+      "price": 899.0
+     },
+     "MH7A4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi + Cellular 128GB - Starlight",
+      "price": 899.0
+     },
+     "MH7C4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi + Cellular 128GB - Purple",
+      "price": 899.0
+     },
+     "MH7D4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi + Cellular 256GB - Space Gray",
+      "price": 999.0
+     },
+     "MH7E4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi + Cellular 256GB - Blue",
+      "price": 999.0
+     },
+     "MH7F4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi + Cellular 256GB - Starlight",
+      "price": 999.0
+     },
+     "MH7G4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi + Cellular 256GB - Purple",
+      "price": 999.0
+     },
+     "MH7H4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi + Cellular 512GB - Space Gray",
+      "price": 1199.0
+     },
+     "MH7J4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi + Cellular 512GB - Blue",
+      "price": 1199.0
+     },
+     "MH7K4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi + Cellular 512GB - Starlight",
+      "price": 1199.0
+     },
+     "MH7L4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi + Cellular 512GB - Purple",
+      "price": 1199.0
+     },
+     "MH7M4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi + Cellular 1TB - Space Gray",
+      "price": 1499.0
+     },
+     "MH7N4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi + Cellular 1TB - Blue",
+      "price": 1499.0
+     },
+     "MH7P4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi + Cellular 1TB - Starlight",
+      "price": 1499.0
+     },
+     "MH7Q4LL/A": {
+      "name": "11-inch iPad Air Wi\u2011Fi + Cellular 1TB - Purple",
+      "price": 1499.0
+     },
+     "MH9D4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi + Cellular 128GB - Space Gray",
+      "price": 1099.0
+     },
+     "MH9E4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi + Cellular 128GB - Blue",
+      "price": 1099.0
+     },
+     "MH9F4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi + Cellular 128GB - Starlight",
+      "price": 1099.0
+     },
+     "MH9G4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi + Cellular 128GB - Purple",
+      "price": 1099.0
+     },
+     "MH9H4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi + Cellular 256GB - Space Gray",
+      "price": 1199.0
+     },
+     "MH9J4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi + Cellular 256GB - Blue",
+      "price": 1199.0
+     },
+     "MH9K4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi + Cellular 256GB - Starlight",
+      "price": 1199.0
+     },
+     "MH9L4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi + Cellular 256GB - Purple",
+      "price": 1199.0
+     },
+     "MH9M4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi + Cellular 512GB - Space Gray",
+      "price": 1399.0
+     },
+     "MH9N4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi + Cellular 512GB - Blue",
+      "price": 1399.0
+     },
+     "MH9P4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi + Cellular 512GB - Starlight",
+      "price": 1399.0
+     },
+     "MH9Q4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi + Cellular 512GB - Purple",
+      "price": 1399.0
+     },
+     "MH9R4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi + Cellular 1TB - Space Gray",
+      "price": 1699.0
+     },
+     "MH9T4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi + Cellular 1TB - Blue",
+      "price": 1699.0
+     },
+     "MH9U4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi + Cellular 1TB - Starlight",
+      "price": 1699.0
+     },
+     "MH9V4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi + Cellular 1TB - Purple",
+      "price": 1699.0
+     },
+     "MHDK4LL/A": {
+      "name": "13-inch iPad Air Wi\u2011Fi 1TB - Purple",
+      "price": 1549.0
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-ipad/ipad-air"
+   },
+   "iPad Pro": {
+    "parts": {
+     "MDWK4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi 256GB with standard glass - Space Black",
+      "price": 1199.0
+     },
+     "MDWL4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi 256GB with standard glass - Silver",
+      "price": 1199.0
+     },
+     "MDWM4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi 512GB with standard glass - Space Black",
+      "price": 1399.0
+     },
+     "MDWN4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi 512GB with standard glass - Silver",
+      "price": 1399.0
+     },
+     "MDWP4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi 1TB with standard glass - Space Black",
+      "price": 1799.0
+     },
+     "MDWQ4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi 1TB with standard glass - Silver",
+      "price": 1799.0
+     },
+     "MDWR4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi 1TB with nano-texture glass - Space Black",
+      "price": 1899.0
+     },
+     "MDWT4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi 1TB with nano-texture glass - Silver",
+      "price": 1899.0
+     },
+     "MDWU4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi 2TB with standard glass - Space Black",
+      "price": 2299.0
+     },
+     "MDWV4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi 2TB with standard glass - Silver",
+      "price": 2299.0
+     },
+     "MDWW4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi 2TB with nano-texture glass - Space Black",
+      "price": 2399.0
+     },
+     "MDWX4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi 2TB with nano-texture glass - Silver",
+      "price": 2399.0
+     },
+     "MDYJ4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi 256GB with standard glass - Space Black",
+      "price": 1499.0
+     },
+     "MDYK4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi 256GB with standard glass - Silver",
+      "price": 1499.0
+     },
+     "MDYL4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi 512GB with standard glass - Space Black",
+      "price": 1699.0
+     },
+     "MDYM4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi 512GB with standard glass - Silver",
+      "price": 1699.0
+     },
+     "MDYN4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi 1TB with standard glass - Space Black",
+      "price": 2099.0
+     },
+     "MDYP4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi 1TB with standard glass - Silver",
+      "price": 2099.0
+     },
+     "MDYQ4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi 1TB with nano-texture glass - Space Black",
+      "price": 2199.0
+     },
+     "MDYR4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi 1TB with nano-texture glass - Silver",
+      "price": 2199.0
+     },
+     "MDYT4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi 2TB with standard glass - Space Black",
+      "price": 2599.0
+     },
+     "MDYU4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi 2TB with standard glass - Silver",
+      "price": 2599.0
+     },
+     "MDYV4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi 2TB with nano-texture glass - Space Black",
+      "price": 2699.0
+     },
+     "MDYW4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi 2TB with nano-texture glass - Silver",
+      "price": 2699.0
+     },
+     "ME2N4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi + Cellular 256GB with standard glass - Space Black",
+      "price": 1399.0
+     },
+     "ME2P4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi + Cellular 256GB with standard glass - Silver",
+      "price": 1399.0
+     },
+     "ME2Q4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi + Cellular 512GB with standard glass - Space Black",
+      "price": 1599.0
+     },
+     "ME2T4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi + Cellular 512GB with standard glass - Silver",
+      "price": 1599.0
+     },
+     "ME2U4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi + Cellular 1TB with standard glass - Space Black",
+      "price": 1999.0
+     },
+     "ME2V4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi + Cellular 1TB with standard glass - Silver",
+      "price": 1999.0
+     },
+     "ME2W4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi + Cellular 1TB with nano-texture glass - Space Black",
+      "price": 2099.0
+     },
+     "ME2X4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi + Cellular 1TB with nano-texture glass - Silver",
+      "price": 2099.0
+     },
+     "ME2Y4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi + Cellular 2TB with standard glass - Space Black",
+      "price": 2499.0
+     },
+     "ME6A4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi + Cellular 2TB with standard glass - Silver",
+      "price": 2499.0
+     },
+     "ME6C4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi + Cellular 2TB with nano-texture glass - Space Black",
+      "price": 2599.0
+     },
+     "ME6D4LL/A": {
+      "name": "11-inch iPad Pro Wi\u2011Fi + Cellular 2TB with nano-texture glass - Silver",
+      "price": 2599.0
+     },
+     "ME7W4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi + Cellular 256GB with standard glass - Space Black",
+      "price": 1699.0
+     },
+     "ME7X4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi + Cellular 256GB with standard glass - Silver",
+      "price": 1699.0
+     },
+     "ME7Y4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi + Cellular 512GB with standard glass - Space Black",
+      "price": 1899.0
+     },
+     "ME8C4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi + Cellular 512GB with standard glass - Silver",
+      "price": 1899.0
+     },
+     "ME8D4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi + Cellular 1TB with standard glass - Space Black",
+      "price": 2299.0
+     },
+     "ME8F4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi + Cellular 1TB with standard glass - Silver",
+      "price": 2299.0
+     },
+     "ME8G4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi + Cellular 1TB with nano-texture glass - Space Black",
+      "price": 2399.0
+     },
+     "ME8H4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi + Cellular 1TB with nano-texture glass - Silver",
+      "price": 2399.0
+     },
+     "ME8J4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi + Cellular 2TB with standard glass - Space Black",
+      "price": 2799.0
+     },
+     "ME8K4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi + Cellular 2TB with standard glass - Silver",
+      "price": 2799.0
+     },
+     "ME8M4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi + Cellular 2TB with nano-texture glass - Space Black",
+      "price": 2899.0
+     },
+     "ME8N4LL/A": {
+      "name": "13-inch iPad Pro Wi\u2011Fi + Cellular 2TB with nano-texture glass - Silver",
+      "price": 2899.0
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-ipad/ipad-pro"
+   },
+   "iPad mini": {
+    "parts": {
+     "MJ674LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi + Cellular 128GB with standard glass - Midnight",
+      "price": 849.0
+     },
+     "MJ684LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi + Cellular 128GB with standard glass - Starlight",
+      "price": 849.0
+     },
+     "MJ6C4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi + Cellular 256GB with standard glass - Midnight",
+      "price": 949.0
+     },
+     "MJ6D4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi + Cellular 256GB with standard glass - Starlight",
+      "price": 949.0
+     },
+     "MJ6F4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi 128GB with standard glass - Midnight",
+      "price": 699.0
+     },
+     "MJ6H4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi + Cellular 512GB with standard glass - Midnight",
+      "price": 1149.0
+     },
+     "MJ6J4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi 128GB with standard glass - Starlight",
+      "price": 699.0
+     },
+     "MJ6K4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi + Cellular 512GB with standard glass - Starlight",
+      "price": 1149.0
+     },
+     "MJ6M4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi + Cellular 512GB with nano-texture glass - Midnight",
+      "price": 1249.0
+     },
+     "MJ6P4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi + Cellular 512GB with nano-texture glass - Starlight",
+      "price": 1249.0
+     },
+     "MJ6Q4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi 256GB with standard glass - Midnight",
+      "price": 799.0
+     },
+     "MJ6R4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi 256GB with standard glass - Starlight",
+      "price": 799.0
+     },
+     "MJ6V4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi 512GB with standard glass - Midnight",
+      "price": 999.0
+     },
+     "MJ6W4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi 512GB with standard glass - Starlight",
+      "price": 999.0
+     },
+     "MJ6X4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi 512GB with nano-texture glass - Midnight",
+      "price": 1099.0
+     },
+     "MJ6Y4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi 512GB with nano-texture glass - Starlight",
+      "price": 1099.0
+     },
+     "ML2Q4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi 256GB with nano-texture glass - Midnight",
+      "price": 899.0
+     },
+     "ML2T4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi 256GB with nano-texture glass - Starlight",
+      "price": 899.0
+     },
+     "ML2W4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi + Cellular 256GB with nano-texture glass - Midnight",
+      "price": 1049.0
+     },
+     "ML2X4LL/A": {
+      "name": "iPad\u00a0mini Wi\u2011Fi + Cellular 256GB with nano-texture glass - Starlight",
+      "price": 1049.0
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-ipad/ipad-mini"
+   }
+  },
+  "iPhone": {
+   "iPhone 17e": {
+    "parts": {
+     "MHRN4LL/A": {
+      "name": "iPhone 17e 256GB Black",
+      "price": 699.0
+     },
+     "MHRP4LL/A": {
+      "name": "iPhone 17e 256GB White",
+      "price": 699.0
+     },
+     "MHRQ4LL/A": {
+      "name": "iPhone 17e 256GB Soft Pink",
+      "price": 699.0
+     },
+     "MHRR4LL/A": {
+      "name": "iPhone 17e 512GB Black",
+      "price": 899.0
+     },
+     "MHRT4LL/A": {
+      "name": "iPhone 17e 512GB White",
+      "price": 899.0
+     },
+     "MHRU4LL/A": {
+      "name": "iPhone 17e 512GB Soft Pink",
+      "price": 899.0
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-iphone/iphone-17e"
+   },
+   "iPhone 18 Pro and iPhone 18 Pro Max": {
+    "parts": {
+     "MJQ34LL/A": {
+      "name": "iPhone\u00a018\u00a0Pro 256GB Black",
+      "price": 1199.0
+     },
+     "MJQ44LL/A": {
+      "name": "iPhone\u00a018\u00a0Pro 256GB Silver",
+      "price": 1199.0
+     },
+     "MJQ54LL/A": {
+      "name": "iPhone\u00a018\u00a0Pro 256GB Burgundy",
+      "price": 1199.0
+     },
+     "MJQ64LL/A": {
+      "name": "iPhone\u00a018\u00a0Pro 256GB Glacier",
+      "price": 1199.0
+     },
+     "MJQ74LL/A": {
+      "name": "iPhone\u00a018\u00a0Pro 512GB Black",
+      "price": 1399.0
+     },
+     "MJQ84LL/A": {
+      "name": "iPhone\u00a018\u00a0Pro 512GB Silver",
+      "price": 1399.0
+     },
+     "MJQ94LL/A": {
+      "name": "iPhone\u00a018\u00a0Pro 512GB Burgundy",
+      "price": 1399.0
+     },
+     "MJQA4LL/A": {
+      "name": "iPhone\u00a018\u00a0Pro 512GB Glacier",
+      "price": 1399.0
+     },
+     "MJQC4LL/A": {
+      "name": "iPhone\u00a018\u00a0Pro 1TB Black",
+      "price": 1799.0
+     },
+     "MJQD4LL/A": {
+      "name": "iPhone\u00a018\u00a0Pro 1TB Silver",
+      "price": 1799.0
+     },
+     "MJQE4LL/A": {
+      "name": "iPhone\u00a018\u00a0Pro 1TB Burgundy",
+      "price": 1799.0
+     },
+     "MJQF4LL/A": {
+      "name": "iPhone\u00a018\u00a0Pro 1TB Glacier",
+      "price": 1799.0
+     },
+     "MJQG4LL/A": {
+      "name": "iPhone\u00a018\u00a0Pro 2TB Black",
+      "price": 2399.0
+     },
+     "MJQH4LL/A": {
+      "name": "iPhone\u00a018\u00a0Pro 2TB Silver",
+      "price": 2399.0
+     },
+     "MJQJ4LL/A": {
+      "name": "iPhone\u00a018\u00a0Pro 2TB Burgundy",
+      "price": 2399.0
+     },
+     "MJQK4LL/A": {
+      "name": "iPhone\u00a018\u00a0Pro 2TB Glacier",
+      "price": 2399.0
+     },
+     "MJW44LL/A": {
+      "name": "iPhone\u00a018 Pro\u00a0Max 256GB Black",
+      "price": 1299.0
+     },
+     "MJW54LL/A": {
+      "name": "iPhone\u00a018 Pro\u00a0Max 256GB Silver",
+      "price": 1299.0
+     },
+     "MJW64LL/A": {
+      "name": "iPhone\u00a018 Pro\u00a0Max 256GB Burgundy",
+      "price": 1299.0
+     },
+     "MJW74LL/A": {
+      "name": "iPhone\u00a018 Pro\u00a0Max 256GB Glacier",
+      "price": 1299.0
+     },
+     "MJW84LL/A": {
+      "name": "iPhone\u00a018 Pro\u00a0Max 512GB Black",
+      "price": 1499.0
+     },
+     "MJW94LL/A": {
+      "name": "iPhone\u00a018 Pro\u00a0Max 512GB Silver",
+      "price": 1499.0
+     },
+     "MJWA4LL/A": {
+      "name": "iPhone\u00a018 Pro\u00a0Max 512GB Burgundy",
+      "price": 1499.0
+     },
+     "MJWC4LL/A": {
+      "name": "iPhone\u00a018 Pro\u00a0Max 512GB Glacier",
+      "price": 1499.0
+     },
+     "MJWD4LL/A": {
+      "name": "iPhone\u00a018 Pro\u00a0Max 1TB Black",
+      "price": 1899.0
+     },
+     "MJWE4LL/A": {
+      "name": "iPhone\u00a018 Pro\u00a0Max 1TB Silver",
+      "price": 1899.0
+     },
+     "MJWF4LL/A": {
+      "name": "iPhone\u00a018 Pro\u00a0Max 1TB Burgundy",
+      "price": 1899.0
+     },
+     "MJWG4LL/A": {
+      "name": "iPhone\u00a018 Pro\u00a0Max 1TB Glacier",
+      "price": 1899.0
+     },
+     "MJWH4LL/A": {
+      "name": "iPhone\u00a018 Pro\u00a0Max 2TB Black",
+      "price": 2499.0
+     },
+     "MJWJ4LL/A": {
+      "name": "iPhone\u00a018 Pro\u00a0Max 2TB Silver",
+      "price": 2499.0
+     },
+     "MJWK4LL/A": {
+      "name": "iPhone\u00a018 Pro\u00a0Max 2TB Burgundy",
+      "price": 2499.0
+     },
+     "MJWL4LL/A": {
+      "name": "iPhone\u00a018 Pro\u00a0Max 2TB Glacier",
+      "price": 2499.0
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-iphone/iphone-18-pro"
+   },
+   "iPhone\u00a016": {
+    "parts": {
+     "MYAP3LL/A": {
+      "name": "iPhone 16 128GB Black",
+      "price": 829.0
+     },
+     "MYAQ3LL/A": {
+      "name": "iPhone 16 128GB White",
+      "price": 829.0
+     },
+     "MYAR3LL/A": {
+      "name": "iPhone 16 128GB Pink",
+      "price": 829.0
+     },
+     "MYAT3LL/A": {
+      "name": "iPhone 16 128GB Ultramarine",
+      "price": 829.0
+     },
+     "MYAW3LL/A": {
+      "name": "iPhone 16 128GB Teal",
+      "price": 829.0
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-iphone/iphone-16"
+   },
+   "iPhone\u00a017": {
+    "parts": {
+     "MG464LL/A": {
+      "name": "iPhone 17 256GB Black",
+      "price": 929.0
+     },
+     "MG474LL/A": {
+      "name": "iPhone 17 256GB White",
+      "price": 929.0
+     },
+     "MG484LL/A": {
+      "name": "iPhone 17 256GB Mist Blue",
+      "price": 929.0
+     },
+     "MG494LL/A": {
+      "name": "iPhone 17 256GB Lavender",
+      "price": 929.0
+     },
+     "MG4A4LL/A": {
+      "name": "iPhone 17 256GB Sage",
+      "price": 929.0
+     },
+     "MG4E4LL/A": {
+      "name": "iPhone 17 512GB Black",
+      "price": 1129.0
+     },
+     "MG4F4LL/A": {
+      "name": "iPhone 17 512GB White",
+      "price": 1129.0
+     },
+     "MG4H4LL/A": {
+      "name": "iPhone 17 512GB Mist Blue",
+      "price": 1129.0
+     },
+     "MG4J4LL/A": {
+      "name": "iPhone 17 512GB Lavender",
+      "price": 1129.0
+     },
+     "MG4Q4LL/A": {
+      "name": "iPhone 17 512GB Sage",
+      "price": 1129.0
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-iphone/iphone-17"
+   },
+   "iPhone\u00a0Air": {
+    "parts": {
+     "MG184LL/A": {
+      "name": "iPhone Air 256GB Space Black",
+      "price": 1099.0
+     },
+     "MG194LL/A": {
+      "name": "iPhone Air 256GB Cloud White",
+      "price": 1099.0
+     },
+     "MG1A4LL/A": {
+      "name": "iPhone Air 256GB Light Gold",
+      "price": 1099.0
+     },
+     "MG1D4LL/A": {
+      "name": "iPhone Air 256GB Sky Blue",
+      "price": 1099.0
+     },
+     "MG1E4LL/A": {
+      "name": "iPhone Air 512GB Space Black",
+      "price": 1299.0
+     },
+     "MG1G4LL/A": {
+      "name": "iPhone Air 512GB Cloud White",
+      "price": 1299.0
+     },
+     "MG1H4LL/A": {
+      "name": "iPhone Air 512GB Light Gold",
+      "price": 1299.0
+     },
+     "MG1J4LL/A": {
+      "name": "iPhone Air 512GB Sky Blue",
+      "price": 1299.0
+     },
+     "MG1L4LL/A": {
+      "name": "iPhone Air 1TB Space Black",
+      "price": 1699.0
+     },
+     "MG1N4LL/A": {
+      "name": "iPhone Air 1TB Cloud White",
+      "price": 1699.0
+     },
+     "MG1P4LL/A": {
+      "name": "iPhone Air 1TB Light Gold",
+      "price": 1699.0
+     },
+     "MG1Q4LL/A": {
+      "name": "iPhone Air 1TB Sky Blue",
+      "price": 1699.0
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-iphone/iphone-air"
+   },
+   "iPhone\u00a0Duo": {
+    "parts": {
+     "MK1E4LL/A": {
+      "name": "iPhone Duo 256GB Star White",
+      "price": 1999.0
+     },
+     "MK1F4LL/A": {
+      "name": "iPhone Duo 256GB Night Sky",
+      "price": 1999.0
+     },
+     "MK1G4LL/A": {
+      "name": "iPhone Duo 512GB Star White",
+      "price": 2199.0
+     },
+     "MK1H4LL/A": {
+      "name": "iPhone Duo 512GB Night Sky",
+      "price": 2199.0
+     },
+     "MK1J4LL/A": {
+      "name": "iPhone Duo 1TB Star White",
+      "price": 2599.0
+     },
+     "MK1L4LL/A": {
+      "name": "iPhone Duo 1TB Night Sky",
+      "price": 2599.0
+     },
+     "MK1Q4LL/A": {
+      "name": "iPhone Duo 2TB Star White",
+      "price": 3199.0
+     },
+     "MK1R4LL/A": {
+      "name": "iPhone Duo 2TB Night Sky",
+      "price": 3199.0
+     }
+    },
+    "url": "https://www.apple.com/shop/buy-iphone/iphone-duo"
+   }
+  }
+ },
+ "updated": 1794935375.854878
+}

@@ -1,0 +1,7 @@
+{"head":{"status":"200"},"body":{"stores":[
+ {"storeName":"Example Store A","storedistance":6.56,"partsAvailability":{
+   "MK1F4LL/A":{"pickupDisplay":"available","messageTypes":{"regular":{"storePickupProductTitle":"iPhone Duo 256GB Night Sky"}}},
+   "MDH14LL/A":{"pickupDisplay":"unavailable","messageTypes":{"regular":{"storePickupProductTitle":"Apple HomeView - Silver"}}}}},
+ {"storeName":"Example Store B","storedistance":"276.85 mi","partsAvailability":{
+   "MK1F4LL/A":{"pickupDisplay":"available","messageTypes":{"regular":{"storePickupProductTitle":"iPhone Duo 256GB Night Sky"}}},
+   "MDH14LL/A":{"pickupDisplay":"available","messageTypes":{"regular":{"storePickupProductTitle":"Apple HomeView - Silver"}}}}}]}}
