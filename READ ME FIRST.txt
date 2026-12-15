@@ -9,11 +9,11 @@ STEP 1 — Put the app on your Mac
    Drag "DuoWatch" into your Applications folder.
 
 STEP 2 — Open it
-   Right-click DuoWatch → click Open → click Open again.
+   Double-click DuoWatch.
+   If the Mac says it can't be opened: click Done, then open
+   System Settings → Privacy & Security → scroll to the bottom →
+   click "Open Anyway" → confirm.
    (Only the first time. Mac asks because it's not from the App Store.)
-
-   Still blocked? Open System Settings → Privacy & Security →
-   scroll to the bottom → click "Open Anyway".
 
 STEP 3 — Get the free "ntfy" app on your iPhone
    App Store → search "ntfy" → Get.
@@ -44,11 +44,13 @@ Done. Leave your Mac on with DuoWatch open.
 =====================================================
  WHAT THE ICON SAYS (top-right of your Mac)
 =====================================================
-   ✓          watching, all good
-   IN STOCK   go buy it now
-   ⏸          Apple asked it to slow down; it waits and retries by itself
-   💤          night time — it checks from 8am to 9pm
-   off        not watching — click the icon → Start Watching
+   It's just the icon — hover over it or click it for details.
+   ((•)) bright        watching, all good
+   waves filling in    checking right now
+   only the dot        night time — it checks from 8am to 9pm
+   dimmed              not watching — click the icon → Start Watching
+   orange              Apple asked it to slow down; it retries by itself
+   green bag           IN STOCK — go buy it now
 
 =====================================================
  IF SOMETHING'S WRONG
@@ -84,7 +86,7 @@ Install from Terminal (equivalent to steps 1–2):
    open /Applications/DuoWatch.app
 If macOS says the app "can't be opened" or "is damaged": it is unsigned, not damaged.
 Have the user approve it in System Settings → Privacy & Security → "Open Anyway"
-(or right-click → Open).
+(on macOS 14 and older, right-click → Open also works).
 
 If the zip itself "can't be opened" / "unsupported file": the download is broken (for
 example an iMessage attachment that arrived as a tiny placeholder). Check its size; the
@@ -105,7 +107,7 @@ Files: ~/Library/Application Support/DuoWatch/
    catalog.json  product list (menu → Browse → Refresh All Products updates it)
    log.txt       activity log (menu → Settings → Open Log)
 
-Status meanings: "⏸ Apple refusing checks" = Apple rate-limited this internet connection
+Status meanings: orange icon / "Apple refusing checks" = Apple rate-limited this internet connection
 (HTTP 541 or dropped connections). The app backs off automatically (up to 30 min) and
 sends a phone message when it recovers. Don't add faster polling; it makes this worse.
 

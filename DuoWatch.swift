@@ -202,6 +202,7 @@ final class Watcher {
     private var generation = 0
     private var checkNow = false
     private(set) var running = false
+    private(set) var isChecking = false
     private var _status: [String: Any] = ["state": "stopped"]
     var status: [String: Any] { lock.lock(); defer { lock.unlock() }; return _status }
     var onChange: (() -> Void)?
@@ -250,6 +251,8 @@ final class Watcher {
                 set(["state": parts.isEmpty ? "no_items" : "no_zip"]); nap(5, gen); continue
             }
             do {
+                isChecking = true; DispatchQueue.main.async { self.onChange?() }
+                defer { isChecking = false; DispatchQueue.main.async { self.onChange?() } }
                 let (now, titles) = try checkStock(parts: parts, zip: st.zip, maxMiles: st.maxMiles)
                 if errors >= 2 {
                     logLine("recovered after \(errors) failures")
@@ -507,6 +510,8 @@ final class App: NSObject, NSApplicationDelegate, NSMenuDelegate {
     let item = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
     let watcher = Watcher()
     var setup: SetupWindow?
+    var pulse: Timer?
+    var pulseStep = 0
     var awake: IOPMAssertionID = 0
     var screen: IOPMAssertionID = 0
     var keepScreenOn: Bool {
@@ -529,10 +534,7 @@ final class App: NSObject, NSApplicationDelegate, NSMenuDelegate {
         IOPMAssertionCreateWithName(kIOPMAssertionTypePreventUserIdleSystemSleep as CFString,
                                     IOPMAssertionLevel(kIOPMAssertionLevelOn), "DuoWatch checking stock" as CFString, &awake)
         applyScreen()
-        let img = NSImage(systemSymbolName: "dot.radiowaves.left.and.right", accessibilityDescription: "DuoWatch")
-        img?.isTemplate = true
-        item.button?.image = img
-        item.button?.imagePosition = .imageLeading
+        item.button?.imagePosition = .imageOnly
         let menu = NSMenu(); menu.delegate = self; item.menu = menu
         watcher.onChange = { [weak self] in self?.refreshTitle() }
         Timer.scheduledTimer(withTimeInterval: 15, repeats: true) { [weak self] _ in self?.refreshTitle() }
@@ -550,32 +552,57 @@ final class App: NSObject, NSApplicationDelegate, NSMenuDelegate {
         editItem.submenu = edit; main.addItem(editItem); NSApp.mainMenu = main
     }
 
-    /// (short menu bar text, longer menu text)
-    func statusText() -> (String, String) {
+    /// What the menu bar icon shows. Like iOS: shape = what it is, fill = activity, color only when it needs you.
+    enum Look { case watching, sleeping, stopped, trouble, inStock }
+
+    /// (icon look, longer menu text)
+    func statusText() -> (Look, String) {
         let s = watcher.status
         let t = s["time"] as? Double
         switch s["state"] as? String ?? "" {
         case "ok":
             let avail = s["available"] as? [String] ?? []
-            if !avail.isEmpty { return ("IN STOCK", "IN STOCK: \(avail.joined(separator: "; "))") }
-            return ("✓", "Watching \(s["watching"] as? Int ?? 0) · checked \(ago(t))")
-        case "starting": return ("…", "Starting")
-        case "error": return ("⚠︎", "Check failed, retrying")
+            if !avail.isEmpty { return (.inStock, "IN STOCK: \(avail.joined(separator: "; "))") }
+            return (.watching, "Watching \(s["watching"] as? Int ?? 0) · checked \(ago(t))")
+        case "starting": return (.watching, "Starting")
+        case "error": return (.trouble, "Check failed, retrying")
         case "backoff":
             let mins = max(0, Int(((s["until"] as? Double ?? 0) - Date().timeIntervalSince1970) / 60))
-            return ("⏸", "Apple refusing checks · retry in \(mins) min")
-        case "off_hours": return ("💤", "Sleeping until \(Watcher.hours.lowerBound)am")
-        case "no_items": return ("–", "Pick something to watch below")
-        case "no_zip": return ("–", "Finish setup")
-        default: return ("off", "Stopped")
+            return (.trouble, "Apple refusing checks · retry in \(mins) min")
+        case "off_hours": return (.sleeping, "Sleeping until \(Watcher.hours.lowerBound)am")
+        case "no_items": return (.stopped, "Pick something to watch below")
+        case "no_zip": return (.stopped, "Finish setup")
+        default: return (.stopped, "Stopped")
         }
     }
 
     func refreshTitle() {
-        let (short, detail) = statusText()
-        item.button?.title = " " + short
-        item.button?.contentTintColor = short == "IN STOCK" ? .systemGreen : nil
-        item.button?.toolTip = "DuoWatch: \(detail)"
+        let (look, detail) = statusText()
+        item.button?.toolTip = "DuoWatch: \(watcher.isChecking ? "checking now…" : detail)"
+        if watcher.isChecking, look != .inStock {
+            if pulse == nil {
+                pulseStep = 0
+                pulse = Timer.scheduledTimer(withTimeInterval: 0.22, repeats: true) { [weak self] _ in
+                    guard let self else { return }
+                    self.pulseStep += 1
+                    self.drawIcon(.watching, waves: [0, 0.34, 0.67, 1][self.pulseStep % 4])
+                }
+            }
+            return
+        }
+        pulse?.invalidate(); pulse = nil
+        drawIcon(look, waves: look == .watching || look == .inStock ? 1 : 0)
+    }
+
+    /// watching: full waves · checking: waves fill in turn · sleeping: dot only
+    /// stopped: dimmed · trouble: orange · in stock: green bag
+    func drawIcon(_ look: Look, waves: Double) {
+        let name = look == .inStock ? "bag.fill" : "dot.radiowaves.left.and.right"
+        let img = NSImage(systemSymbolName: name, variableValue: waves, accessibilityDescription: "DuoWatch")
+        img?.isTemplate = true
+        item.button?.image = img
+        item.button?.appearsDisabled = look == .stopped
+        item.button?.contentTintColor = look == .inStock ? .systemGreen : look == .trouble ? .systemOrange : nil
     }
 
     // MARK: Menu
@@ -610,8 +637,10 @@ final class App: NSObject, NSApplicationDelegate, NSMenuDelegate {
         m.removeAllItems()
         let st = Store.shared
         header(m, "DuoWatch")
-        let (short, detail) = statusText()
-        info(m, detail, symbol: short == "IN STOCK" ? "bag.fill" : short == "✓" ? "checkmark.circle.fill" : "exclamationmark.circle")
+        let (look, detail) = statusText()
+        let sym: [Look: String] = [.inStock: "bag.fill", .watching: "dot.radiowaves.left.and.right", .sleeping: "moon.zzz",
+                                   .trouble: "exclamationmark.triangle", .stopped: "pause.circle"]
+        info(m, detail, symbol: sym[look])
         if !st.zip.isEmpty { info(m, "Stores within \(Int(st.maxMiles)) mi of \(st.zip)", symbol: "mappin.and.ellipse") }
         if watcher.running {
             action(m, "Check Now", #selector(checkNow), symbol: "arrow.clockwise")
